@@ -41,8 +41,8 @@ Foto's kunnen verborgen metadata bevatten, zoals de GPS-locatie waar ze zijn gem
 
 **Op de Website:**
 
-- Nieuwsbriefinschrijving (e-mailadres, optioneel uw voornaam, en de taal van de Website waarop u zich inschrijft: Nederlands of Engels)
-- Contactformulier (voor- en achternaam, e-mailadres, optioneel uw telefoonnummer en de naam van uw voedselbos, de onderwerpen die u aanvinkt, uw bericht, en de taal van de Website)
+- Nieuwsbriefinschrijving (e-mailadres, optioneel uw voornaam en de taal van de Website waarop u zich inschrijft: Nederlands of Engels)
+- Contactformulier (voor- en achternaam, e-mailadres, optioneel uw telefoonnummer en de naam van uw voedselbos, de onderwerpen die u aanvinkt, uw bericht en de taal van de Website)
 
 Een bericht via het contactformulier wordt als e-mail, verstuurd via Azure Communication Services van Microsoft, afgeleverd in onze mailbox <hello@myfoodforest.nl>, met uw e-mailadres als antwoordadres. De Website slaat uw bericht zelf niet op.
 
@@ -53,8 +53,8 @@ Een bericht via het contactformulier wordt als e-mail, verstuurd via Azure Commu
 - Loggegevens (IP-adres, toegangstijden, foutlogs) voor het beheren en beveiligen van onze Diensten
 - Websitestatistieken via Plausible Analytics, zonder cookies en zonder dat uw IP-adres wordt opgeslagen (zie artikel 11.1)
 - Technische browser- en verbindingsgegevens (zoals IP-adres, TLS-fingerprint en User-Agent) die Cloudflare Turnstile verwerkt om onze formulieren tegen bots te beschermen (zie artikel 11.1)
-- Foutmeldingen die de App en het Portaal naar Sentry sturen wanneer er iets misgaat: technische gegevens over de fout, de versie van de App of het Portaal en het type apparaat of de browser. Wij stellen Sentry zo in dat het standaard geen persoonsgegevens verzamelt, en wij gebruiken het niet voor performance tracing of profiling (zie artikel 6.1)
-- Technische verbindingsgegevens (zoals uw IP-adres) die de kaartaanbieders ontvangen wanneer kaartbeelden worden geladen of een adres wordt opgezocht: Mapbox in het Portaal, en PDOK in het Portaal en de App (zie artikelen 6.1 en 11.3)
+- Foutmeldingen die de App en het Portaal naar Sentry sturen wanneer er iets misgaat: technische gegevens over de fout, de versie van de App of het Portaal en het type apparaat of de browser. Wij stellen Sentry zo in dat het standaard geen persoonsgegevens verzamelt en wij gebruiken het niet voor performance tracing of profiling (zie artikel 6.1)
+- Technische verbindingsgegevens (zoals uw IP-adres) die de kaartaanbieders ontvangen wanneer kaartbeelden worden geladen of een adres wordt opgezocht: Mapbox in het Portaal en PDOK in het Portaal en de App (zie artikelen 6.1 en 11.3)
 - Pushmeldingen: als u pushmeldingen toestaat, registreert de App een apparaat-token (uitgegeven door Apple of Google), het platform (iOS of Android) en de versie van de App bij onze meldingsdienst, zodat wij u bijvoorbeeld kunnen berichten wanneer er iets te oogsten is (zie artikelen 6.1 en 9.7)
 
 In de App gebruiken wij geen advertentie-identificaties (zoals de iOS IDFA of Android Advertising ID), device fingerprinting of tracking door derden. Op de Website gebruiken wij geen advertentie- of trackingcookies; de technische browserkenmerken die Cloudflare Turnstile uitleest, worden alleen gebruikt om bots tegen te houden.
@@ -107,7 +107,7 @@ Externe bedrijven die ons helpen onze Diensten te exploiteren:
 
 Met onze verwerkers hebben wij verwerkersovereenkomsten gesloten zoals vereist door artikel 28 AVG.
 
-Cloudflare verwerkt de signalen van Turnstile als verwerker namens ons, en gebruikt deze daarnaast als zelfstandige verwerkingsverantwoordelijke om de botdetectie van Turnstile te verbeteren. Zie de [Turnstile Privacy Addendum](https://www.cloudflare.com/turnstile-privacy-policy/) van Cloudflare.
+Cloudflare verwerkt de signalen van Turnstile als verwerker namens ons en gebruikt deze daarnaast als zelfstandige verwerkingsverantwoordelijke om de botdetectie van Turnstile te verbeteren. Zie de [Turnstile Privacy Addendum](https://www.cloudflare.com/turnstile-privacy-policy/) van Cloudflare.
 
 De App en het Portaal gebruiken ook de openbare kaart- en adresdiensten van PDOK, het Nederlandse platform voor openbare geodata, voor luchtfoto's en het opzoeken van adressen. Deze verzoeken gaan rechtstreeks vanuit uw browser of apparaat naar PDOK, niet via onze servers. PDOK ontvangt het gevraagde kaartgebied of de adresgegevens die u voor een opzoeking invoert, samen met uw IP-adres en standaard verzoekgegevens. PDOK is niet onze verwerker; PDOK gaat onder eigen verantwoordelijkheid met deze gegevens om. Zie de [privacyverklaring van PDOK](https://www.pdok.nl/privacy).
 
@@ -214,9 +214,9 @@ Dit hoofdstuk beschrijft ons gebruik van cookies en vergelijkbare technologieën
 
 Onze Website plaatst **geen** analytics-, advertentie- of trackingcookies. Onze eigen websitecode plaatst geen cookies en slaat niets op in uw browser. Wij tonen geen cookiebanner, omdat wij alleen technologieën gebruiken waarvoor geen toestemming nodig is (zie hieronder).
 
-**Websitestatistieken (Plausible Analytics).** Op de Website meten wij het gebruik met Plausible Analytics van Plausible Insights OÜ (Estland). Plausible gebruikt geen cookies en slaat niets op in uw browser. Om bezoeken te kunnen tellen zonder u te volgen, berekent Plausible uit uw IP-adres en User-Agent een anonieme code met een sleutel die elke 24 uur wordt vervangen en verwijderd; uw IP-adres en User-Agent zelf worden niet opgeslagen. Wij zien alleen geaggregeerde statistieken, zoals bezochte pagina's, verwijzende websites, browser, besturingssysteem, apparaattype en land of regio, en nooit gegevens van individuele bezoekers. Plausible verwerkt en bewaart deze gegevens in de EU. Zie het [databeleid van Plausible](https://plausible.io/data-policy) voor details.
+**Websitestatistieken (Plausible Analytics).** Op de Website meten wij het gebruik met Plausible Analytics van Plausible Insights OÜ (Estland). Plausible gebruikt geen cookies en slaat niets op in uw browser. Om bezoeken te kunnen tellen zonder u te volgen, berekent Plausible uit uw IP-adres en User-Agent een anonieme code met een sleutel die elke 24 uur wordt vervangen en verwijderd; uw IP-adres en User-Agent zelf worden niet opgeslagen. Wij zien alleen geaggregeerde statistieken, zoals bezochte pagina's, verwijzende websites, browser, besturingssysteem, apparaattype en land of regio en nooit gegevens van individuele bezoekers. Plausible verwerkt en bewaart deze gegevens in de EU. Zie het [databeleid van Plausible](https://plausible.io/data-policy) voor details.
 
-**Botcontrole (Cloudflare Turnstile).** Het nieuwsbriefformulier en het contactformulier zijn beveiligd met Cloudflare Turnstile van Cloudflare, Inc. (Verenigde Staten), om spam en misbruik door geautomatiseerde programma's (bots) tegen te gaan. Turnstile wordt geladen op de pagina's waarop een van deze formulieren staat en voert in uw browser een korte controle uit. Daarvoor verwerkt Cloudflare technische signalen zoals uw IP-adres, de TLS-fingerprint en User-Agent van uw browser en de uitkomst van tests op kenmerken en gedrag van uw browser; Turnstile leest hiervoor gegevens uit uw browser uit en kan daarbij ook gegevens in uw browser opslaan. Turnstile leest niet mee met wat u in de formulieren invult. Na de controle stuurt uw browser een eenmalige code (token) mee met het formulier; onze server laat die code, samen met uw IP-adres, door Cloudflare controleren. Volgens Cloudflare zijn deze signalen strikt noodzakelijk om bots te detecteren en te blokkeren, en worden ze niet gebruikt om personen te identificeren, te profileren of te volgen. Wij beschouwen deze controle als strikt noodzakelijk voor de beveiliging van onze formulieren en vragen daarvoor geen toestemming. Zie de [Turnstile Privacy Addendum](https://www.cloudflare.com/turnstile-privacy-policy/) van Cloudflare voor details.
+**Botcontrole (Cloudflare Turnstile).** Het nieuwsbriefformulier en het contactformulier zijn beveiligd met Cloudflare Turnstile van Cloudflare, Inc. (Verenigde Staten), om spam en misbruik door geautomatiseerde programma's (bots) tegen te gaan. Turnstile wordt geladen op de pagina's waarop een van deze formulieren staat en voert in uw browser een korte controle uit. Daarvoor verwerkt Cloudflare technische signalen zoals uw IP-adres, de TLS-fingerprint en User-Agent van uw browser en de uitkomst van tests op kenmerken en gedrag van uw browser; Turnstile leest hiervoor gegevens uit uw browser uit en kan daarbij ook gegevens in uw browser opslaan. Turnstile leest niet mee met wat u in de formulieren invult. Na de controle stuurt uw browser een eenmalige code (token) mee met het formulier; onze server laat die code, samen met uw IP-adres, door Cloudflare controleren. Volgens Cloudflare zijn deze signalen strikt noodzakelijk om bots te detecteren en te blokkeren en worden ze niet gebruikt om personen te identificeren, te profileren of te volgen. Wij beschouwen deze controle als strikt noodzakelijk voor de beveiliging van onze formulieren en vragen daarvoor geen toestemming. Zie de [Turnstile Privacy Addendum](https://www.cloudflare.com/turnstile-privacy-policy/) van Cloudflare voor details.
 
 Behalve Plausible en Cloudflare Turnstile laadt de Website geen scripts of inhoud van derden, zoals externe lettertypen, video's of socialemediaknoppen. Links naar social media (zoals Instagram, LinkedIn en Facebook) op de Website zijn gewone links; er worden geen socialemediatrackers geladen op onze pagina's.
 
@@ -246,13 +246,13 @@ Het Portaal plaatst de cookies en slaat de browsergegevens op die hieronder staa
 
 Deze cookies zijn strikt noodzakelijk om in te loggen en worden niet gebruikt om u te volgen.
 
-**Ontwikkelaarsmodus (alleen als u deze aanzet).** Als u in het Portaal de ontwikkelaarsmodus aanzet, slaat het Portaal die keuze, en een bijbehorende instelling voor een ontwikkelaarstool, op in de `localStorage` van uw browser (`mff.developer-mode` en `mff.rq-devtools`). Er wordt niets opgeslagen tenzij u de modus aanzet. De gegevens blijven op uw apparaat en worden niet gebruikt om u te volgen.
+**Ontwikkelaarsmodus (alleen als u deze aanzet).** Als u in het Portaal de ontwikkelaarsmodus aanzet, slaat het Portaal die keuze en een bijbehorende instelling voor een ontwikkelaarstool, op in de `localStorage` van uw browser (`mff.developer-mode` en `mff.rq-devtools`). Er wordt niets opgeslagen tenzij u de modus aanzet. De gegevens blijven op uw apparaat en worden niet gebruikt om u te volgen.
 
 **Kaarten (Mapbox).** Het Portaal toont kaarten met de kaartsoftware van Mapbox. Deze software slaat een anonieme identificatiecode op in de `localStorage` van uw browser (onder een naam die begint met `mapbox.eventData`) en stuurt op elke pagina met een kaart anonieme gebruiksgegevens naar Mapbox (`events.mapbox.com`). Dit hoort bij de kaartdienst van Mapbox. Wij tonen hiervoor geen toestemmingsbanner. Zie de [privacyverklaring van Mapbox](https://www.mapbox.com/legal/privacy) voor details.
 
 **Luchtfoto's en adressen opzoeken (PDOK).** Het Portaal laadt luchtfoto's en zoekt adressen op bij PDOK. Hierbij wordt niets in uw browser opgeslagen, maar PDOK ontvangt wel uw IP-adres (zie artikel 6.1).
 
-**Foutrapportage (Sentry).** Het Portaal meldt fouten aan Sentry. Hierbij wordt niets in uw browser opgeslagen. In het Portaal hebben wij de performance tracing en sessietracking van Sentry uitgezet, en verwijderen wij zoektermen uit paginaadressen en vervangen wij e-mailadressen in foutteksten voordat een melding wordt verstuurd.
+**Foutrapportage (Sentry).** Het Portaal meldt fouten aan Sentry. Hierbij wordt niets in uw browser opgeslagen. In het Portaal hebben wij de performance tracing en sessietracking van Sentry uitgezet en verwijderen wij zoektermen uit paginaadressen en vervangen wij e-mailadressen in foutteksten voordat een melding wordt verstuurd.
 
 **Rechtsgrondslag**: Strikt noodzakelijke opslag is vrijgesteld van het toestemmingsvereiste; voor de onderliggende verwerking baseren wij ons op de uitvoering van onze overeenkomst met u en op ons gerechtvaardigd belang bij een veilige, goed functionerende dienst.
 
@@ -270,7 +270,7 @@ Onze Diensten zijn niet bedoeld voor kinderen onder de 16. Wij verzamelen niet b
 
 ## 13. Marketingcommunicatie
 
-Met uw toestemming kunnen wij u marketingcommunicatie sturen over onze diensten, zoals onze nieuwsbrief. Voor de nieuwsbrief gebruiken wij een dubbele opt-in: na uw inschrijving ontvangt u een e-mail met een bevestigingslink, en pas nadat u daarop hebt geklikt, ontvangt u de nieuwsbrief. Elke nieuwsbrief bevat een afmeldlink. U kunt zich op elk moment afmelden door:
+Met uw toestemming kunnen wij u marketingcommunicatie sturen over onze diensten, zoals onze nieuwsbrief. Voor de nieuwsbrief gebruiken wij een dubbele opt-in: na uw inschrijving ontvangt u een e-mail met een bevestigingslink en pas nadat u daarop hebt geklikt, ontvangt u de nieuwsbrief. Elke nieuwsbrief bevat een afmeldlink. U kunt zich op elk moment afmelden door:
 
 - De afmeldlink in e-mails te gebruiken
 - Meldingsinstellingen in de App aan te passen

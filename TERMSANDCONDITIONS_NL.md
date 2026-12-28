@@ -159,11 +159,11 @@ Als u van mening bent dat Inhoud op onze Diensten illegaal is of inbreuk maakt o
 - Uw naam en e-mailadres
 - Een verklaring dat u te goeder trouw meent dat uw melding juist is
 
-Wij bevestigen de ontvangst van uw melding, beoordelen deze zorgvuldig, tijdig en niet-willekeurig, en informeren u over onze beslissing. Wij kunnen de verwerking van meldingen staken van personen die herhaaldelijk kennelijk ongegronde meldingen indienen, na een voorafgaande waarschuwing.
+Wij bevestigen de ontvangst van uw melding, beoordelen deze zorgvuldig, tijdig en niet-willekeurig en informeren u over onze beslissing. Wij kunnen de verwerking van meldingen staken van personen die herhaaldelijk kennelijk ongegronde meldingen indienen, na een voorafgaande waarschuwing.
 
 ## 8. Privacy en Gegevensbescherming
 
-Wij verwerken persoonsgegevens in overeenstemming met onze [Privacyverklaring](./PRIVACY_NL.md), waarin staat welke gegevens wij verzamelen, waarom, en welke rechten u heeft. De Privacyverklaring is een informatiedocument zoals vereist door de AVG; waar wij ons voor specifieke verwerkingen op uw toestemming baseren, vragen wij die afzonderlijk.
+Wij verwerken persoonsgegevens in overeenstemming met onze [Privacyverklaring](./PRIVACY_NL.md), waarin staat welke gegevens wij verzamelen, waarom en welke rechten u heeft. De Privacyverklaring is een informatiedocument zoals vereist door de AVG; waar wij ons voor specifieke verwerkingen op uw toestemming baseren, vragen wij die afzonderlijk.
 
 ## 9. Betalingen en Abonnementen
 
@@ -175,7 +175,7 @@ Een voedselbos in My Food Forest heeft een plan: Freemium (gratis), Grow, Pro of
 
 - Betalingen verlopen via onze betaalverwerker Stripe; wij slaan zelf geen betaalgegevens op
 - Abonnementen gelden per maand of per jaar en verlengen automatisch, tenzij u ze vóór het einde van de lopende periode opzegt via het Portaal; vóór een jaarlijkse verlenging herinneren wij u hieraan
-- Prijswijzigingen kondigen wij minimaal 30 dagen van tevoren aan, en u kunt opzeggen voordat deze ingaan
+- Prijswijzigingen kondigen wij minimaal 30 dagen van tevoren aan en u kunt opzeggen voordat deze ingaan
 - Facturen en uw betaalgeschiedenis vindt u in het Portaal
 - Voor terugbetalingen en het herroepingsrecht gelden de bepalingen van artikel 16
 
