@@ -1,7 +1,7 @@
 # Privacy Policy
 
 **My Food Forest B.V.**  
-Last updated: October 19, 2026
+Last updated: December 28, 2026
 
 ## 1. Introduction
 
@@ -124,6 +124,10 @@ We may disclose your information when required by law or to:
 ### 6.3 Business Transfers
 
 In case of merger, acquisition, or sale of assets, your data may be transferred to the new entity.
+
+### 6.4 An AI assistant you connect yourself
+
+If you connect an AI assistant yourself in the portal (such as Claude by Anthropic or ChatGPT by OpenAI), we send the data about your food forest that the assistant asks for to that assistant, at your request. At your request, your assistant can also change data in your food forest, for example create or complete a task, log a harvest or add a note to a plant. The provider of the assistant processes this data under its own privacy terms, possibly outside the EEA. You can disconnect at any time in the portal. After that, the assistant receives no more data from us.
 
 We do not sell your personal data, and we do not share it with third parties for marketing purposes.
 
@@ -311,5 +315,5 @@ Email: <hello@myfoodforest.nl>
 
 *This privacy policy is available in [Dutch](./PRIVACY_NL.md).*
 
-**Document Version**: 1.4  
+**Document Version**: 1.5  
 **Effective Date**: October 19, 2026
