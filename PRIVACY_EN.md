@@ -316,4 +316,4 @@ Email: <hello@myfoodforest.nl>
 *This privacy policy is available in [Dutch](./PRIVACY_NL.md).*
 
 **Document Version**: 1.5  
-**Effective Date**: October 19, 2026
+**Effective Date**: December 28, 2026

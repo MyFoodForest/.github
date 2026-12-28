@@ -315,4 +315,4 @@ E-mail: <hello@myfoodforest.nl>
 *Deze privacyverklaring is beschikbaar in het [Engels](./PRIVACY_EN.md).*
 
 **Documentversie**: 1.5  
-**Ingangsdatum**: 19 oktober 2026
+**Ingangsdatum**: 28 december 2026
