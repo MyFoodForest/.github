@@ -1,7 +1,7 @@
 # Privacyverklaring
 
 **My Food Forest B.V.**  
-Laatst bijgewerkt: 19 oktober 2026
+Laatst bijgewerkt: 28 december 2026
 
 ## 1. Inleiding
 
@@ -123,6 +123,10 @@ Wij kunnen uw informatie openbaar maken wanneer vereist door de wet of om:
 ### 6.3 Bedrijfsoverdrachten
 
 In geval van fusie, overname of verkoop van activa, kunnen uw gegevens worden overgedragen aan de nieuwe entiteit.
+
+### 6.4 Een AI-assistent die u zelf koppelt
+
+Als u in het portaal zelf een AI-assistent koppelt (zoals Claude van Anthropic of ChatGPT van OpenAI), sturen wij op uw verzoek de gegevens van uw voedselbos die de assistent opvraagt naar die assistent. Uw assistent kan op uw verzoek ook gegevens in uw voedselbos wijzigen, bijvoorbeeld een taak aanmaken of afronden, een oogst vastleggen of een notitie bij een plant zetten. De aanbieder van de assistent verwerkt deze gegevens onder zijn eigen privacyvoorwaarden, mogelijk buiten de EER. U kunt de koppeling op elk moment verbreken in het portaal. Daarna ontvangt de assistent geen gegevens meer van ons.
 
 Wij verkopen uw persoonsgegevens niet en delen deze niet met derden voor marketingdoeleinden.
 
@@ -310,5 +314,5 @@ E-mail: <hello@myfoodforest.nl>
 
 *Deze privacyverklaring is beschikbaar in het [Engels](./PRIVACY_EN.md).*
 
-**Documentversie**: 1.4  
-**Ingangsdatum**: 19 oktober 2026
+**Documentversie**: 1.5  
+**Ingangsdatum**: 28 december 2026
